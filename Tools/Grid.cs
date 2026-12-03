@@ -182,5 +182,7 @@ public record GridPosition(int Row, int Column)
 
     public static GridPosition operator +(GridPosition a, GridPosition b) => new( a.Row + b.Row, a.Column + b.Column );
 
+    public static implicit operator GridPosition((int Row, int Column) tuple) => new(tuple.Row, tuple.Column);
+
     #endregion
 }
